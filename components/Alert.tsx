@@ -8,15 +8,17 @@ export default function Alert  ()  {
       )}
     >
         <>
-            <strong>HAMFEST 2026 will be held on 28-29 Nov. 2026 (NITK SURATHKAL, MANGALURU).</strong>{' '}
+            <strong>We are available on 145.100 MHZ(Simplex) as well as on Talk Group-27304 (Digital).</strong>{' '}
             <a
-                href={`https://hfi2026.nitk.ac.in/`}
+                href={`https://wa.me/+918578003221`}
                 target="_blank" rel="noopener noreferrer"
                 className="underline text-red-700 hover:text-success duration-200 transition-colors"
             >
-              CLICK to Register
+                What's App For more details
             </a>
         </>
     </div>
   )
 }
+
+
