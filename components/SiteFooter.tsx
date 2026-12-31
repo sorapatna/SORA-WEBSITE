@@ -105,7 +105,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="border bg-gray-200" />
-        <p className=" w-full text-center regular-18 text-black pb-5">Copyright © {2026} | All rights reserved by Society Of Radio Amateurs</p>
+        <p className=" w-full text-center regular-18 text-black pb-5">Copyright © {2027} | All rights reserved by Society Of Radio Amateurs</p>
       </div>
     </footer>
   )
